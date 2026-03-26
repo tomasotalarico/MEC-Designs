@@ -1,0 +1,24 @@
+{
+  "name": "mec-designs",
+  "version": "1.0.0",
+  "description": "MEC Designs - API and backend services",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --coverage",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "supertest": "^7.2.2"
+  },
+  "keywords": [
+    "mec-designs",
+    "api"
+  ],
+  "author": "Tomaso Talarico",
+  "license": "MIT"
+}
